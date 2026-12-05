@@ -3,7 +3,9 @@
 - 開催日：2026-12-05
 - [コンテスト](https://atcoder.jp/contests/abc487)
 - [順位表（LitKei）](https://atcoder.jp/contests/abc487/standings?watching=LitKei)
-- 本番結果：**3完（A〜C）、600点、3052位、32:31**
+- 本番結果：**3完（A〜C）、600点、3044位、32:31**
+- パフォーマンス：1069
+- レート：1065 → 1064（-1）
 - 未AC：D（誤答1回）、E（誤答4回）
 - 復習：D・Eともに復習AC（復習込み5完）。
 
