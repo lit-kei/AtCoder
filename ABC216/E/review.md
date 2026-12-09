@@ -1,5 +1,7 @@
 # ABC216 E — Amusement Park
 
+- アルゴリズム名（検索用）: 貪欲法（Greedy）、ソート、等差数列の和、操作の一括処理（Batch Processing / Arithmetic Progression）
+
 - 問題: https://atcoder.jp/contests/abc216/tasks/abc216_e
 - 結果: **ヒント後AC**（本人報告）
 - コード: [main.cpp](main.cpp)
