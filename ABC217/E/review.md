@@ -1,5 +1,7 @@
 # ABC217 E — Sorting Queries
 
+- アルゴリズム名（検索用）: 優先度付きキュー（Priority Queue）、最小ヒープ、FIFOキュー、遅延処理（Lazy Processing）、償却計算量（Amortized Analysis）
+
 - 問題: https://atcoder.jp/contests/abc217/tasks/abc217_e
 - 結果: **ヒント後AC**（本人報告）
 - 提出コード: [main.cpp](main.cpp)
