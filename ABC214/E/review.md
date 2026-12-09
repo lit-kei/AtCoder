@@ -1,5 +1,7 @@
 # ABC214 E — Packing Under Range Regulations
 
+- アルゴリズム名（検索用）: 貪欲法（Greedy）、区間スケジューリング、イベントソート、優先度付きキュー・最小ヒープ（Priority Queue / Earliest Deadline First）
+
 - 問題: https://atcoder.jp/contests/abc214/tasks/abc214_e
 - 結果: **ヒント後AC**（本人報告）
 - コード: [main.cpp](main.cpp)
