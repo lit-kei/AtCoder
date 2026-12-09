@@ -1,5 +1,7 @@
 # ABC212 E — Safety Journey
 
+- アルゴリズム名（検索用）: 動的計画法（DP）、グラフDP、補集合DP、禁止遷移の除外、隣接リスト（Graph DP / Complement Transitions）
+
 - 問題: https://atcoder.jp/contests/abc212/tasks/abc212_e
 - 結果: **完全自力AC**（本人報告）
 - コード: [main.cpp](main.cpp)
