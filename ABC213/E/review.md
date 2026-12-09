@@ -1,5 +1,7 @@
 # ABC213 E — Stronger Takahashi
 
+- アルゴリズム名（検索用）: 0-1 BFS、幅優先探索（BFS）、deque、最短路（Zero-One BFS / Shortest Path）
+
 - 問題: https://atcoder.jp/contests/abc213/tasks/abc213_e
 - 結果: **AC（状態の考え方に関するヒント後、自力修正）**（本人報告）
 - コード: [main.cpp](main.cpp)
