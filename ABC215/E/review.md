@@ -1,5 +1,7 @@
 # ABC215 E — Chain Contestant
 
+- アルゴリズム名（検索用）: bit DP（ビットDP）、集合DP（Bitmask DP）、部分列DP（Subsequence DP）、状態圧縮DP
+
 - 問題: https://atcoder.jp/contests/abc215/tasks/abc215_e
 - 結果: **完全自力AC**（本人報告）
 - コード: [main.cpp](main.cpp)
